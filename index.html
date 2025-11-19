@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disney XD</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <nav class="navbar navbar-expand-lg" id="mainNavbar">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <img src="imagenes/logoGreen.svg" alt="Disney XD Logo" class="logo">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Hogar</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#clasicos">Clásicos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#programacion">Programación</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#historia">Historia</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- SECCION HERO -->
+        <section id="hero" class="hero-section">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-10 text-center text-lg-start">
+                        <h1 class="title-hero" id="sombraHome">¡LA DIVERSIÓN ESTÁ DE VUELTA!</h1>
+                        <h2 class="subtitle-hero my-3 col-lg-6">PREPÁRATE PARA LA NUEVA ERA DE DISNEY XD</h2> 
+                        <p class="text-hero mb-2 col-lg-5">
+                            Las aventuras que definieron una generación han vuelto para conquistar a una nueva audiencia.
+                        </p>
+                        <a href="#programacion" class="btn btn-primary btn-lg btn-custom">Ver programación</a>
+                    </div>
+                </div>
+            </div>
+            <img class="hero-image" src="imagenes/GravityFalls.svg" alt="Dipper y Mabel de Gravity Falls">
+        </section>
+
+        <!-- SECCION CLASICOS -->
+        <section id="clasicos" class="clasicos-section text-center">
+            <div class="container">
+                <h1 class="title-section" id="sombraClasicos">¡CLÁSICOS IMPERDIBLES!</h1>
+                <p class="text-section-subtitle fw-bold">Estos fueron los shows que lo empezaron todo.</p>
+                
+                <!-- VERSIÓN ESCRITORIO - LAS TARJETAS AHORA ESTÁN DENTRO DEL ROW -->
+                <div class="row justify-content-center mt-5 d-none d-md-flex">
+                    <div class="col-md-6 col-lg-5 mb-4">
+                        <div class="programa-card">
+                            <div class="card-image phineas-y-ferb"></div>
+                            <div class="card-info">
+                                <span class="nombre-programa">Phineas y Ferb</span>
+                                <span class="horario-programa">Lun a Vier - 17hs</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-5 mb-4">
+                        <div class="programa-card">
+                            <div class="card-image gravity-falls-card"></div>
+                            <div class="card-info">
+                                <span class="nombre-programa">Gravity Falls</span>
+                                <span class="horario-programa">Sáb y Dom - 10hs</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        
+                <!-- VERSIÓN CELU (ESTA YA ESTABA BIEN) -->
+                    <div id="clasicosCarouselMobile" class="carousel slide mt-5 d-md-none">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#clasicosCarouselMobile" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                            <button type="button" data-bs-target="#clasicosCarouselMobile" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                        </div>
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <div class="programa-card">
+                                    <div class="card-image phineas-y-ferb"></div>
+                                    <div class="card-info">
+                                        <span class="nombre-programa">Phineas y Ferb</span>
+                                        <span class="horario-programa">Lun a Vier - 17hs</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="programa-card">
+                                    <div class="card-image gravity-falls-card"></div>
+                                    <div class="card-info">
+                                        <span class="nombre-programa">Gravity Falls</span>
+                                        <span class="horario-programa">Sáb y Dom - 10hs</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCION NUEVOS EPISODIOS -->
+        <section id="episodios" class="nuevos-episodios-section d-flex align-items-center justify-content-center text-center">
+            <div class="container content-layer">
+                <h1 class="title-section" id="sombraNuevos">¡NUEVOS EPISODIOS!</h1>
+                <p class="lead text-white mt-3">La historia de nuestros personajes favoritos no ha terminado.</p>
+                <p class="lead text-white mb-4">Mantente atento a los nuevos episodios y especiales de <strong>Phineas y Ferb</strong>.</p>
+                <a href="https://www.youtube.com/watch?v=L23qqubCBEA" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-lg btn-custom-secondary">Mirá el <strong>TRAILER OFICIAL</strong>
+                </a>
+            </div>
+        </section>
+        
+        <!-- SECCION PROGRAMACION -->
+        <section id="programacion" class="programacion-section">
+            <div class="container text-center">
+                <h1 class="title-section" id="sombraProgramacion">PROGRAMACIÓN</h1>
+                <p class="text-section-subtitle">¡No te pierdas ni un minuto de la acción!</p>
+                <p class="lead mb-4">Aquí tienes los horarios para que te organices y disfrutes de tus shows favoritos.</p>
+        
+                <!-- DÍAS -->
+                <div id="days-carousel" class="splide">
+                    <div class="splide__track">
+                        <ul class="splide__list">
+                            <li class="splide__slide" data-day="sab">SAB</li>
+                            <li class="splide__slide" data-day="dom">DOM</li>
+                            <li class="splide__slide" data-day="lun">LUN</li>
+                            <li class="splide__slide" data-day="mar">MAR</li>
+                            <li class="splide__slide" data-day="mie">MIER</li>
+                            <li class="splide__slide" data-day="jue">JUE</li>
+                            <li class="splide__slide" data-day="vie">VIE</li>
+                        </ul>
+                    </div>
+                </div>
+        
+                <!-- HORARIOS -->
+                <div class="lista-horarios-wrapper">
+                    <div id="schedule-lun" class="horario-list active-schedule">
+                        <div class="horario-item"><span class="horario-hora">8 hs</span> <span>Star vs. las Fuerzas del Mal</span></div>
+                        <div class="horario-item"><span class="horario-hora">9 hs</span> <span>Kick Buttowski</span></div>
+                        <div class="horario-item"><span class="horario-hora">10 hs</span> <span>Gravity Falls</span></div>
+                        <div class="horario-item"><span class="horario-hora">11 hs</span> <span>Pucca</span></div>
+                        <div class="horario-item"><span class="horario-hora">12 hs</span> <span>Campamento Lakebottom</span></div>
+                        <div class="horario-item"><span class="horario-hora">13 hs</span> <span>Galaxia Wander</span></div>
+                        <div class="horario-item"><span class="horario-hora">14 hs</span> <span>Phineas y Ferb</span></div>
+                        <div class="horario-item"><span class="horario-hora">15 hs</span> <span>BajoTerra</span></div>
+                        <div class="horario-item"><span class="horario-hora">16 hs</span> <span>Randy Cunningham: Ninja Total</span></div>
+                        <div class="horario-item"><span class="horario-hora">17 hs</span> <span>Ultimate Spider-Man</span></div>
+                        <div class="horario-item"><span class="horario-hora">18 hs</span> <span>Kim Possible</span></div>
+                        <div class="horario-item"><span class="horario-hora">19 hs</span> <span>Gravity Falls</span></div>
+                        <div class="horario-item"><span class="horario-hora">20 hs</span> <span>Star vs. las Fuerzas del Mal</span></div>
+                        <div class="horario-item"><span class="horario-hora">21 hs</span> <span>BajoTerra</span></div>
+                        <div class="horario-item"><span class="horario-hora">22 hs</span> <span>Phineas y Ferb</span></div>
+                    </div>
+                    <div id="schedule-mar" class="horario-list">
+                        <div class="horario-item"><span class="horario-hora">8 hs</span> <span>Galaxia Wonder</span></div>
+                        <div class="horario-item"><span class="horario-hora">9 hs</span> <span>Kid vs Kat</span></div>
+                        <div class="horario-item"><span class="horario-hora">10 hs</span> <span>Gravity Falls</span></div>
+                        <div class="horario-item"><span class="horario-hora">11 hs</span> <span>Bajoterra</span></div>
+                        <div class="horario-item"><span class="horario-hora">12 hs</span> <span>Randy Cunningham: Ninja Total</span></div>
+                        <div class="horario-item"><span class="horario-hora">13 hs</span> <span>Star Wars Rebels</span></div>
+                        <div class="horario-item"><span class="horario-hora">14 hs</span> <span>Phineas y Ferb</span></div>
+                        <div class="horario-item"><span class="horario-hora">15 hs</span> <span>Kick Buttowski</span></div>
+                        <div class="horario-item"><span class="horario-hora">16 hs</span> <span>Campamento Lakebottoml</span></div>
+                        <div class="horario-item"><span class="horario-hora">17 hs</span> <span>Los Vengadores Unidos</span></div>
+                        <div class="horario-item"><span class="horario-hora">18 hs</span> <span>Los sustitutos</span></div>
+                        <div class="horario-item"><span class="horario-hora">19 hs</span> <span>Gravity Falls</span></div>
+                        <div class="horario-item"><span class="horario-hora">20 hs</span> <span>Star vs. las Fuerzas del Mal</span></div>
+                        <div class="horario-item"><span class="horario-hora">21 hs</span> <span>BajoTerra</span></div>
+                        <div class="horario-item"><span class="horario-hora">22 hs</span> <span>Phineas y Ferb</span></div>
+                    </div>
+                    <div id="schedule-mie" class="horario-list">
+                        <div class="horario-item"><span class="horario-hora">8 hs</span> <span>Star vs. las Fuerzas del Mal</span></div>
+                        <div class="horario-item"><span class="horario-hora">9 hs</span> <span>Kick Buttowski</span></div>
+                        <div class="horario-item"><span class="horario-hora">10 hs</span> <span>Gravity Falls</span></div>
+                        <div class="horario-item"><span class="horario-hora">11 hs</span> <span>Pucca</span></div>
+                        <div class="horario-item"><span class="horario-hora">12 hs</span> <span>Campamento Lakebottom</span></div>
+                        <div class="horario-item"><span class="horario-hora">13 hs</span> <span>Galaxia Wander</span></div>
+                        <div class="horario-item"><span class="horario-hora">14 hs</span> <span>Phineas y Ferb</span></div>
+                        <div class="horario-item"><span class="horario-hora">15 hs</span> <span>BajoTerra</span></div>
+                        <div class="horario-item"><span class="horario-hora">16 hs</span> <span>Randy Cunningham: Ninja Total</span></div>
+                        <div class="horario-item"><span class="horario-hora">17 hs</span> <span>Ultimate Spider-Man</span></div>
+                        <div class="horario-item"><span class="horario-hora">18 hs</span> <span>Kim Possible</span></div>
+                        <div class="horario-item"><span class="horario-hora">19 hs</span> <span>Gravity Falls</span></div>
+                        <div class="horario-item"><span class="horario-hora">20 hs</span> <span>Star vs. las Fuerzas del Mal</span></div>
+                        <div class="horario-item"><span class="horario-hora">21 hs</span> <span>BajoTerra</span></div>
+                        <div class="horario-item"><span class="horario-hora">22 hs</span> <span>Phineas y Ferb</span></div>
+                    </div>
+                    <div id="schedule-jue" class="horario-list">
+                        <div class="horario-item"><span class="horario-hora">8 hs</span> <span>Randy Cunningham: Ninja Total</span></div>
+                        <div class="horario-item"><span class="horario-hora">9 hs</span> <span>Kick Buttowski</span></div>
+                        <div class="horario-item"><span class="horario-hora">10 hs</span> <span>Gravity Falls</span></div>
+                        <div class="horario-item"><span class="horario-hora">11 hs</span> <span>Kim Posible</span></div>
+                        <div class="horario-item"><span class="horario-hora">12 hs</span> <span>Campamento Lakebottom</span></div>
+                        <div class="horario-item"><span class="horario-hora">13 hs</span> <span>Galaxia Wander</span></div>
+                        <div class="horario-item"><span class="horario-hora">14 hs</span> <span>Phineas y Ferb</span></div>
+                        <div class="horario-item"><span class="horario-hora">15 hs</span> <span>Pucca</span></div>  
+                        <div class="horario-item"><span class="horario-hora">16 hs</span> <span>Randy Cunningham: Ninja Total</span></div>
+                        <div class="horario-item"><span class="horario-hora">17 hs</span> <span>Los Vengadores Unidos</span></div>
+                        <div class="horario-item"><span class="horario-hora">18 hs</span> <span>La Ley de Milo Murphy</span></div>
+                        <div class="horario-item"><span class="horario-hora">19 hs</span> <span>Gravity Falls</span></div>
+                        <div class="horario-item"><span class="horario-hora">20 hs</span> <span>Star vs. las Fuerzas del Mal</span></div>
+                        <div class="horario-item"><span class="horario-hora">21 hs</span> <span>Kick Buttowski</span></div>
+                        <div class="horario-item"><span class="horario-hora">22 hs</span> <span>Phineas y Ferb</span></div>                                              
+                    </div>
+                    <div id="schedule-vie" class="horario-list">
+                        <div class="horario-item"><span class="horario-hora">8 hs</span> <span>Galaxia Wonder</span></div>
+                        <div class="horario-item"><span class="horario-hora">9 hs</span> <span>Pucca</span></div>
+                        <div class="horario-item"><span class="horario-hora">10 hs</span> <span>Gravity Falls</span></div>
+                        <div class="horario-item"><span class="horario-hora">11 hs</span> <span>Kit vs Kat</span></div>
+                        <div class="horario-item"><span class="horario-hora">12 hs</span> <span>La Ley de Milo Murphy</span></div>
+                        <div class="horario-item"><span class="horario-hora">13 hs</span> <span>star Wars Rebels</span></div>
+                        <div class="horario-item"><span class="horario-hora">14 hs</span> <span>Phineas y Ferb</span></div>
+                        <div class="horario-item"><span class="horario-hora">15 hs</span> <span>BajoTerra</span></div>    
+                        <div class="horario-item"><span class="horario-hora">16 hs</span> <span>Randy Cunningham: Ninja Total</span></div>
+                        <div class="horario-item"><span class="horario-hora">17 hs</span> <span>Los Vengadores Unidos</span></div>
+                        <div class="horario-item"><span class="horario-hora">18 hs</span> <span>Kim Possible</span></div>
+                        <div class="horario-item"><span class="horario-hora">19 hs</span> <span>Gravity Falls</span></div>
+                        <div class="horario-item"><span class="horario-hora">20 hs</span> <span>Star vs. las Fuerzas del Mal</span></div>
+                        <div class="horario-item"><span class="horario-hora">21 hs</span> <span>Kim Posible</span></div>
+                        <div class="horario-item"><span class="horario-hora">22 hs</span> <span>Phineas y Ferb</span></div>                                            
+                    </div>
+                    <div id="schedule-sab" class="horario-list">
+                        <div class="horario-item"><span class="horario-hora">8 hs</span> <span>Pucca</span></div>
+                        <div class="horario-item"><span class="horario-hora">9 hs</span> <span>Kit vs Kat</span></div>
+                        <div class="horario-item"><span class="horario-hora">10 hs</span> <span>Kit vs Kat</span></div>
+                        <div class="horario-item"><span class="horario-hora">11 hs</span> <span>Galaxia Wonder</span></div>
+                        <div class="horario-item"><span class="horario-hora">12 hs</span> <span>Campamento Lakebottom</span></div>
+                        <div class="horario-item"><span class="horario-hora">13 hs</span> <span>Campamento Lakebottom</span></div>
+                        <div class="horario-item"><span class="horario-hora">14 hs</span> <span>Star vs las Fuerzas del Mal</span></div>
+                        <div class="horario-item"><span class="horario-hora">15 hs</span> <span>Star vs las Fuerzas del Mal</span></div>    
+                        <div class="horario-item"><span class="horario-hora">16 hs</span> <span>Randy Cunningham: Ninja Total</span></div>
+                        <div class="horario-item"><span class="horario-hora">17 hs</span> <span>Los Vengadores Unidos</span></div>
+                        <div class="horario-item"><span class="horario-hora">18 hs</span> <span>Ultimate Spider-Man</span></div>
+                        <div class="horario-item"><span class="horario-hora">19 hs</span> <span>Guardianes de la Galaxia</span></div>
+                        <div class="horario-item"><span class="horario-hora">20 hs</span> <span>Noche de Estrenos</span></div>
+                        <div class="horario-item"><span class="horario-hora">21 hs</span> <span>BajoTerra</span></div>
+                        <div class="horario-item"><span class="horario-hora">22 hs</span> <span>Phineas y Ferb</span></div>                                            
+                    </div>
+                    <div id="schedule-dom" class="horario-list">
+                        <div class="horario-item"><span class="horario-hora">8 hs</span> <span>Pucca</span></div>
+                        <div class="horario-item"><span class="horario-hora">9 hs</span> <span>Kick Buttowski</span></div>
+                        <div class="horario-item"><span class="horario-hora">10 hs</span> <span>Kick Buttowski</span></div>
+                        <div class="horario-item"><span class="horario-hora">11 hs</span> <span>Los sustitutos</span></div>
+                        <div class="horario-item"><span class="horario-hora">12 hs</span> <span>Gravity Falls</span></div>
+                        <div class="horario-item"><span class="horario-hora">13 hs</span> <span>Gravity Falls</span></div>
+                        <div class="horario-item"><span class="horario-hora">14 hs</span> <span>Star Wars Rebels</span></div>
+                        <div class="horario-item"><span class="horario-hora">15 hs</span> <span>Star Wars Rebels</span></div> 
+                        <div class="horario-item"><span class="horario-hora">16 hs</span> <span>Kim Posible</span></div>
+                        <div class="horario-item"><span class="horario-hora">17 hs</span> <span>Los Vengadores Unidos</span></div>
+                        <div class="horario-item"><span class="horario-hora">18 hs</span> <span>Ultimate Spider-Man</span></div>
+                        <div class="horario-item"><span class="horario-hora">19 hs</span> <span>Guardianes de la Galaxia/span></div>
+                        <div class="horario-item"><span class="horario-hora">20 hs</span> <span>Noche de Estrenos</span></div>
+                        <div class="horario-item"><span class="horario-hora">21 hs</span> <span>BajoTerra</span></div>
+                        <div class="horario-item"><span class="horario-hora">22 hs</span> <span>Phineas y Ferb</span></div>                                               
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCION HISTORIA -->
+        <section id="historia" class="historia-section text-center">
+            <div class="container">
+                <h1 class="title-section" id="sombraHistoria">LA HISTORIA QUE NO CONOCÍAS</h1>
+                <p class="text-section-subtitle mb-1">Descubre los secretos detrás de tus shows favoritos.</p>
+                <p class="lead mb-3">Sumérgete en el detrás de escena de los dibujos animados que marcaron tu infancia.</p>
+                <!-- CARRUSEL -->
+                <div id="historiaCarousel" class="carousel slide">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#historiaCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#historiaCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#historiaCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                        <button type="button" data-bs-target="#historiaCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                    </div>
+                    <div class="carousel-inner">
+                        <!-- Gravity Falls -->
+                        <div class="carousel-item active">
+                            <div class="historia-card-interactiva">
+                                <div class="historia-image-container">
+                                    <picture>
+                                        <source media="(min-width: 768px)" srcset="imagenes/gravityFalls.jpg">
+                                        <img src="imagenes/Gravity.Vertical.jpg" alt="Dipper y Mabel de Gravity Falls">
+                                    </picture>
+                                </div>
+                                <div class="historia-card-body">
+                                    <h3 class="historia-show-title">Gravity Falls</h3>
+                                    <p class="historia-text">
+                                        La serie fue creada por Alex Hirsch, inspirado en sus veranos de infancia. Él y su hermana gemela, Ariel, son la base para Dipper y Mabel. El show se convirtió en un éxito por su humor, misterios y códigos ocultos que mantuvieron a los fans teorizando hasta el final.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Phineas y Ferb -->
+                        <div class="carousel-item">
+                            <div class="historia-card-interactiva">
+                                <div class="historia-image-container">
+                                    <picture>
+                                        <source media="(min-width: 768px)" srcset="imagenes/PhineasyFerbHorizontal.webp">
+                                        <img src="imagenes/phineasFerb.jpg" alt="Phineas y Ferb">
+                                    </picture>
+                                </div>
+                                <div class="historia-card-body">
+                                    <h3 class="historia-show-title">Phineas y Ferb</h3>
+                                    <p class="historia-text">
+                                        Creada por Dan Povenmire y Jeff "Swampy" Marsh, la idea de la serie surgió de un simple dibujo de un niño con cabeza de triángulo. Estuvieron presentando el concepto durante 16 años antes de que Disney finalmente le diera luz verde, convirtiéndose en una de sus series más exitosas.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Kick Buttowski-->
+                        <div class="carousel-item">
+                            <div class="historia-card-interactiva">
+                                <div class="historia-image-container">
+                                    <picture>
+                                        <source media="(min-width: 768px)" srcset="imagenes/KickButt.Horizontal.jpg">
+                                        <img src="imagenes/kickbutt.Vertical.jpg" alt="Kick Buttowski">
+                                    </picture>
+                                </div>
+                                <div class="historia-card-body">
+                                    <h3 class="historia-show-title">Kick Buttowski</h3>
+                                    <p class="historia-text">
+                                        Sandro Corsaro, el creador, se inspiró en su propia infancia en un pequeño pueblo de         Massachusetts. Kick está basado en el hermano menor de uno de sus amigos, quien era conocido por sus audaces acrobacias y su espíritu intrépido.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Star vs. las Fuerzas del Mal-->
+                        <div class="carousel-item">
+                             <div class="historia-card-interactiva">
+                                <div class="historia-image-container">
+                                    <picture>
+                                        <source media="(min-width: 768px)" srcset="imagenes/StarButerflyHorizontal.webp">
+                                        <img src="imagenes/starButterflyVertical.jpg" alt="Phineas y Ferb">
+                                    </picture>
+                                </div>
+                                <div class="historia-card-body">
+                                    <h3 class="historia-show-title">Star vs. las Fuerzas del Mal</h3>
+                                    <p class="historia-text">
+                                        Creada por Daron Nefcy, fue la segunda mujer en crear una serie animada para Disney.         Originalmente, Star iba a ser una niña de cuarto grado que creía tener poderes mágicos, pero la idea evolucionó a la princesa mágica de otra dimensión que conocemos hoy.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+        
+                    </div>
+                    <!-- Flechas -->
+                    <button class="carousel-control-prev" type="button" data-bs-target="#historiaCarousel"         data-bs-slide-to="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#historiaCarousel"         data-bs-slide-to="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCION FINAL -->
+         <section id="final-wrapper">
+            <div class="final-section text-center">
+                
+                <div class="container">
+                    <h1 class="title-section" id="sombraFooter">¡LA ESPERA TERMINÓ!</h1>
+                    <p class="final-subtitle">Sintoniza Disney XD o en <strong>Disney+</strong> para revivir la aventura que te hizo reír y soñar.</p>
+                    <h2 class="final-cta">¡LA NUEVA ERA ESTÁ AQUÍ!</h2>
+                    <img src="imagenes/KickButtowski.svg" alt="Kick Buttowski" class="floating-char char-kick">
+                    <img src="imagenes/Bajoterra.svg" alt="Eli Shane de Bajoterra" class="floating-char char-eli">
+                    <img src="imagenes/StarButterfly.svg" alt="Star Butterfly" class="floating-char char-star">
+                    <img src="imagenes/DipperMabelSaltando.svg" alt="Dipper y Mabel" class="floating-char char-gravity">
+                </div>
+            </div>
+            <footer id="main-footer">
+                <div class="container">
+                    <div class="row gy-4">
+                        <div class="col-md-4">
+                            <img src="imagenes/LogoFormas.svg" alt="Disney XD Logo" class="footer-logo mb-3">
+                        </div>
+                        <div class="col-md-4">
+                            <h5 class="mb-2">¡Seguinos en redes!</h5>
+                            <div>
+                                <a href="https://www.youtube.com/@disneyplusla" target="_blank" rel="noopener noreferrer" class="social-link">
+                                    <img src="imagenes/youtube-new.png" alt="Logo YouTube" style="height: 35px; width: auto;">
+                                </a>
+                                <a href="https://www.instagram.com/disneyplusla/?hl=es-la" target="_blank" rel="noopener noreferrer" class="social-link">
+                                    <img src="imagenes/instagram-new.png" alt="Logo Instagram" style="height: 35px; width: auto;">
+                                </a>
+                            </div>
+                            <ul class="list-unstyled mt-3">
+                                <li><a href="#">Política de Privacidad</a></li>
+                                <li><a href="#">Términos y Condiciones</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-md-4">
+                            <h5>Navegación</h5>
+                            <ul class="list-unstyled">
+                                <li><a href="#">Hogar</a></li>
+                                <li><a href="#clasicos">Clásicos Imperdibles</a></li>
+                                <li><a href="#programacion">Programación</a></li>
+                                <li><a href="#historia">La historia que no conocias</a></li>
+                            </ul>
+                        </div>
+                        <div class="footer-copy">
+                            <p>&copy; 2025 | Disney XD | Camila Junco</p>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+        </section>
+    </main>
+    
+    <!-- Bootstrap-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+    <!-- Animación Carrusel Historia-->
+    <script>
+        const historiaCards = document.querySelectorAll('.historia-card-interactiva');
+        historiaCards.forEach(card => {
+            card.addEventListener('click', () => {
+                card.classList.toggle('info-visible');
+            });
+        });
+        const historiaCarousel = document.getElementById('historiaCarousel');
+        historiaCarousel.addEventListener('slide.bs.carousel', () => {
+            historiaCards.forEach(card => {
+                card.classList.remove('info-visible');
+            });
+        });
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            var splide = new Splide('#days-carousel', {
+                type: 'loop', 
+                perPage: 5,     
+                focus: 'center', 
+                padding: '2rem', 
+                gap: '0.5rem', 
+                pagination: false,
+                breakpoints: {
+                    767: {
+                        perPage: 2, 
+                        padding: '1rem', 
+                    }
+                }
+            }).mount();
+
+            function updateSchedule(activeIndex) {
+                const activeSlide = splide.Components.Slides.getAt(activeIndex).slide;
+                const currentDay = activeSlide.dataset.day;
+                document.querySelectorAll('.horario-list').forEach(list => {
+                    list.classList.remove('active-schedule');
+                });
+                const scheduleToShow = document.getElementById('schedule-' + currentDay);
+                if (scheduleToShow) {
+                    scheduleToShow.classList.add('active-schedule');
+                }
+            }
+
+            splide.on('moved', function (newIndex) {
+                updateSchedule(newIndex);
+            });
+
+            updateSchedule(splide.index);
+        });
+    </script>
+</body>
+</html>

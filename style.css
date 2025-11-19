@@ -1,0 +1,612 @@
+/* VARIABLES */
+:root {
+    --xd-orange: #FF981F;
+    --xd-purple: #9F00E8;
+    --xd-turquoise: #00CED1;
+    --xd-green: #00E286;
+    --xd-white: #ffffff;
+    --xd-dark-purple: #4D0070;
+}
+
+body {
+    font-family: 'Kanit', sans-serif;
+    color: var(--xd-white);
+    background-color: var(--xd-orange); 
+    padding-top: 2rem;
+}
+
+/* Clases para Títulos */
+.title-section {
+    font-weight: 900;
+    font-style: italic;
+    font-size: clamp(2.5rem, 8vw, 5rem);
+    line-height: 1.1;
+}
+.text-section-subtitle {
+    color: var(--xd-white);
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+/* HEADER / NAVBAR */
+#mainNavbar {
+    background-color: var(--xd-purple) !important;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    border-radius: 25px;
+    margin: 0 auto 2rem auto; 
+    width: 90%;
+    max-width: 1200px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+#mainNavbar .logo {
+    height: 40px;
+}
+#mainNavbar .nav-link {
+    color: var(--xd-white) !important;
+    font-weight: 700;
+    margin: 0 0.5rem;
+    transition: color 0.3s ease;
+}
+#mainNavbar .nav-link:hover {
+    color: var(--xd-green) !important;
+}
+.navbar-toggler {
+    border: none;
+}
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(255, 255, 255, 1)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+/* 2. SECCIÓN HERO */
+
+.hero-section {
+    position: relative;
+    overflow: hidden; 
+    padding-top: 3rem;
+    padding-bottom: 3rem; 
+    min-height: auto;
+}
+.title-hero {
+    font-size: clamp(3rem, 10vw, 6rem);
+    font-weight: 900;
+    font-style: italic;
+    color: var(--xd-green);
+    text-shadow: 10px 7px 0 var(--xd-purple);
+}
+.subtitle-hero {
+    color: var(--xd-purple);
+    font-weight: 700;
+}
+.text-hero {
+    color: var(--xd-purple);
+    font-weight: 500;
+    max-width: 500px;
+}
+.btn-custom {
+    background-color: var(--xd-purple);
+    border: none;
+    font-weight: 700;
+    padding: 0.75rem 2rem;
+    transition: background-color 0.3s;
+}
+.btn-custom:hover {
+    background-color: var(--xd-purple);
+}
+.hero-image {
+    position: relative; 
+    display: block;
+    width: 80%; 
+    max-width: 350px; 
+    margin: 3rem auto 0; 
+}
+
+/* SECCIÓN CLÁSICOS */
+.clasicos-section {
+    background-color: var(--xd-turquoise);
+    padding: 6rem 0;
+}
+#sombraClasicos {
+    color: var(--xd-orange);
+    text-shadow: 10px 7px 0 var(--xd-purple);
+}
+.programa-card {
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.programa-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+.card-image {
+    width: 100%;
+    height: 250px;
+    background-size: cover;
+    background-position: center;
+}
+
+.phineas-y-ferb { 
+    background-image: url(imagenes/PhineasFerbArbol.webp); 
+    background-position: center 60%;
+}
+.gravity-falls-card { 
+    background-image: url(imagenes/Gravity.jpg); 
+    background-position: center 70%;
+}
+
+.card-info {
+    background-color: var(--xd-orange);
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+.nombre-programa {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--xd-purple);
+    line-height: 1;
+}
+.horario-programa {
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--xd-white);
+}
+/* CARRUSEL CELU */
+#clasicosCarouselMobile {
+    padding: 0; 
+}
+#clasicosCarouselMobile .carousel-inner {
+    overflow: hidden;
+}
+#clasicosCarouselMobile .carousel-item {
+    padding: 0 15px;
+    transition: transform 0.4s ease-in-out;
+}
+#clasicosCarouselMobile .carousel-indicators {
+    margin-bottom: -1.5rem; 
+}
+#clasicosCarouselMobile .carousel-indicators button {
+    width: 15px;
+    height: 15px;
+    margin: 0 8px;
+    border-radius: 50%;
+    border: none;
+    background-color: var(--xd-purple);
+    opacity: 0.5;
+}
+#clasicosCarouselMobile .carousel-indicators .active {
+    background-color: var(--xd-orange);
+    opacity: 1;
+}
+
+/* SECCIÓN NUEVOS EPISODIOS */
+.nuevos-episodios-section {
+    position: relative;
+    min-height: 600px;
+    background-image: url('imagenes/phineasyFerb.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; 
+}
+.nuevos-episodios-section::before {
+    content: '';
+    position: absolute;
+    top: 0; 
+    left: 0;
+    width: 100%; 
+    height: 100%;
+    background-color: rgba(7, 104, 104, 0.7); 
+    z-index: 1;
+}
+.content-layer {
+    position: relative;
+    z-index: 2;
+}
+#sombraNuevos {
+    color: var(--xd-turquoise);
+    text-shadow: 9px 7px 0 var(--xd-purple);
+}
+.btn-custom-secondary {
+    background-color: var(--xd-turquoise);
+    color: var(--xd-white);
+    border: none;
+    font-weight: 700;
+    padding: 0.75rem 2rem;
+    transition: background-color 0.3s;
+}
+.btn-custom-secondary:hover {
+    background-color: var(--xd-white);
+}
+
+/* 5. SECCIÓN PROGRAMACIÓN */
+.programacion-section {
+    background-color: var(--xd-purple);
+    padding: 4rem 0; 
+    height: 100vh;
+    display: flex; 
+    flex-direction: column;
+    justify-content: center;
+}
+#sombraProgramacion {
+    color: var(--xd-green);
+    text-shadow: 10px 7px 0 var(--xd-orange);
+}
+
+/* --- ESTILOS PARA EL CARRUSEL DE DÍAS (SPLIDE) --- */
+#days-carousel .splide__slide {
+    background-color: var(--xd-orange);
+    color: var(--xd-purple);
+    font-weight: 700;
+    padding: 0.5rem 1rem;
+    margin: 0 0.5rem;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    transform: scale(0.9); 
+}
+#days-carousel .splide__slide.is-active {
+    background-color: var(--xd-green);
+    color: var(--xd-purple);
+    opacity: 1; 
+    transform: scale(1.1); 
+}
+#days-carousel .splide__arrow {
+    background-color: var(--xd-green); 
+}
+#days-carousel .splide__arrow svg {
+    fill: var(--xd-purple); 
+}
+
+
+/* --- CONTENEDOR DE LA LISTA DE HORARIOS --- */
+.lista-horarios-wrapper {
+    margin-top: 2rem;
+    position: relative;
+    height: 50vh; /* Altura fija para el contenedor de la lista */
+}
+
+/* --- ESTILOS PARA CADA LISTA INDIVIDUAL Y SU ANIMACIÓN --- */
+.horario-list {
+    background-color: var(--xd-green);
+    color: var(--xd-purple); /* Color de texto por defecto */
+    border-radius: 20px;
+    padding: 1rem;
+    font-weight: 500;
+    
+    /* Controla el scroll si la lista es muy larga */
+    overflow-y: auto; 
+    
+    /* Posicionamiento para la animación */
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 90%;
+    max-width: 600px;
+    max-height: 100%;
+
+    /* --- ESTADO INICIAL (OCULTO) PARA LA ANIMACIÓN --- */
+    opacity: 0;
+    transform: translate(-50%, -20px); /* Empieza un poco arriba */
+    visibility: hidden;
+    transition: all 0.5s ease-in-out;
+
+    scrollbar-width: thin;
+    scrollbar-color: var(--xd-orange) var(--xd-purple);
+}
+.horario-list::-webkit-scrollbar {
+    width: 8px; /* Ancho de la barra de scroll vertical */
+}
+.horario-list::-webkit-scrollbar-track {
+    background: var(--xd-purple); /* Color de fondo violeta */
+    border-radius: 10px; /* Bordes redondeados para la pista */
+}
+.horario-list::-webkit-scrollbar-thumb {
+    background-color: var(--xd-orange); /* Color naranja para el pulgar */
+    border-radius: 10px; /* Bordes redondeados para el pulgar */
+    
+    /* Borde sutil que le da un mejor acabado */
+    border: 2px solid var(--xd-purple); 
+}
+
+.horario-list.active-schedule {
+    /* --- ESTADO FINAL (VISIBLE) PARA LA ANIMACIÓN --- */
+    opacity: 1;
+    transform: translate(-50%, 0); /* Baja a su posición final */
+    visibility: visible;
+}
+
+
+/* --- ESTILOS DE LOS ITEMS DENTRO DE LA LISTA (COMO YA LOS TENÍAS) --- */
+.horario-item {
+    display: flex;
+    justify-content: space-between;
+    text-align: right;
+    padding: 0.25rem 0.25rem;
+    gap: 1rem;
+}
+.horario-item:last-child { 
+    border-bottom: none; 
+}
+.horario-hora {
+    font-size: x-large;
+    font-weight: 800;
+    padding: 0.25rem 0.25rem;
+    white-space: nowrap;
+}
+
+/* SECCIÓN HISTORIA */
+.historia-section {
+    background-color: var(--xd-purple);
+    padding: 6rem 0;
+}
+#sombraHistoria {
+    color: var(--xd-turquoise);
+    text-shadow: 10px 7px 0 var(--xd-orange);
+}
+.historia-card-interactiva {
+    background-color: var(--xd-orange);
+    border-radius: 20px;
+    overflow: hidden;
+    cursor: pointer;
+    position: relative;
+    max-width: 600px;
+    margin: 0 auto;
+    transition: max-height 0.7s ease-in-out;
+    max-height: 500px;
+}
+.historia-image-container {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 16 / 9;
+}
+.historia-image-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 152, 31, 0.7); 
+    opacity: 0; 
+    transition: opacity 0.5s ease-in-out;
+    z-index: 1; 
+}
+.historia-card-interactiva img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.historia-card-body {
+    padding: 1.5rem;
+    text-align: left;
+    color: var(--xd-white);
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    z-index: 2; 
+    opacity: 0; 
+    transform: translateY(20px);
+    transition: opacity 0.5s ease-in-out 0.2s, transform 0.5s ease-in-out 0.2s;
+}
+.historia-card-interactiva.info-visible {
+    max-height: 1000px; 
+}
+.historia-card-interactiva.info-visible .historia-image-container::before {
+    opacity: 1;
+}
+.historia-card-interactiva.info-visible .historia-card-body {
+    opacity: 1; 
+    transform: translateY(0); 
+}
+.historia-show-title {
+    color: var(--xd-purple);
+    font-weight: 800;
+}
+
+/* --- SECCION FINAL --- */
+#final-wrapper {
+    background-color: var(--xd-green); 
+    overflow: hidden; 
+}
+.final-section {
+    position: relative; 
+    z-index: 1;
+    padding: 6rem 0;
+    padding-bottom: 30px;
+}
+#main-footer {
+    position: relative; 
+    z-index: 10;        
+    margin-top: -190px;
+    width: 90%;
+    height: 280px;
+    max-width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: var(--xd-orange);
+    border-radius: 20px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+    padding: 3rem;
+    color: var(--xd-dark-purple);
+
+    .footer-logo {
+        height: 150px;
+        width: auto; 
+    }
+    .list-unstyled a {
+    color: var(--xd-white);
+    }
+    .list-unstyled a:hover {
+    color: var(--xd-purple);}
+}
+.final-cta-container {
+    position: relative;
+    margin-top: 3rem;
+    display: inline-block;
+}
+.final-cta {
+    position: relative;
+    z-index: 2; 
+    margin-top: 2rem;
+    font-size: clamp(2rem, 4vw, 2rem);
+    font-weight: 900;
+    color: var(--xd-green);
+    display: inline-block;
+    background-image: url("imagenes/PoligonoVioleta.svg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 480px;
+    padding: 1rem 17rem;
+}
+.floating-char {
+    position: absolute;
+    width: 160px; 
+    display: none;
+}
+#sombraFooter {
+    color: var(--xd-orange);
+    text-shadow: 10px 7px 0 var(--xd-purple);
+}
+.footer-container {
+    background-color: var(--xd-orange);
+    padding: 3rem 1.5rem 1.5rem 1.5rem; 
+    color: var(--xd-purple);
+    border-radius: 20px;
+    width: 90%;
+    max-width: 1500px;
+    margin: 0 auto;
+    box-shadow: 0 -4px 15px rgba(0, 0, 0, 0.2);
+}
+.footer-copy {
+    color: #ffffff;
+    border-top: 2px solid (--xd-purple);
+    margin-top: 0.5rem;
+    padding-top: 1rem;
+}
+.social-icon {
+    margin: 0 10px; 
+    display: inline-block; 
+    transition: transform 0.3s ease; 
+}
+.social-icon:hover {
+    transform: scale(1.1);
+}
+.social-icon img {
+    height: 3rem; 
+    width: auto; 
+}
+
+@media (max-width: 767px) {
+        .title-hero, #sombraClasicos {
+        text-shadow: 4px 3px 0 var(--xd-purple);}
+        #sombraNuevos{
+        text-shadow: 4px 3px 0 var(--xd-purple);
+        } 
+        #sombraFooter{
+        text-shadow: 4px 3px 0 var(--xd-purple);
+        }
+        #sombraProgramacion{
+        text-shadow: 4px 3px 0 var(--xd-orange);
+        }
+        #sombraHistoria{
+        text-shadow: 4px 3px 0 var(--xd-orange);
+        }
+    .historia-image-container {
+        aspect-ratio: 3 / 4;
+    }
+    .historia-card-body {
+        padding: 1rem;
+    }
+    .historia-show-title {
+        font-size: 1.5rem;
+    }
+    .historia-text {
+        font-size: 0.9rem; 
+        line-height: 1.4;
+    }
+
+    .final-section {
+        padding-bottom: 50px; 
+    }
+    #main-footer {
+        margin-top: -280px; 
+        height: 800px;
+        text-align: center;
+    }
+    .final-cta {
+        width: 95%; 
+        max-width: 400px;
+        margin-left: auto; 
+        margin-right: auto;
+        text-align: center;
+        font-size: clamp(1.2rem, 7vw, 2.2rem);
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
+        margin-top: 10px;
+        margin-bottom: 3rem;
+    }
+    .floating-char {
+    display: none;}
+}
+
+@media (min-width: 992px) {
+    .hero-image {
+        max-width: 650px;
+    }
+}
+/* ESCRITORIO */
+@media (min-width: 992px) {
+    .hero-section {
+        display: flex;
+        align-items: center;
+        min-height: calc(100vh - 120px);
+        padding-top: 0; 
+        padding-bottom: 0;
+    }
+    .hero-image {
+        position: absolute;
+        z-index: 1;
+        right: 5%;
+        bottom: 5%;
+        width: 35%;
+        max-width: 500px;
+        margin-top: 0; 
+    }
+    .hero-section .container {
+        position: relative;
+        z-index: 2;
+    }
+    .floating-char {
+        display: block;
+        }
+    .char-kick {
+        top: 9%;
+        left: 5%;
+        width: 180px;
+    }
+    .char-eli {
+        bottom: 33%;
+        left: 7%;
+        width: 250px;
+    }
+    .char-star {
+        bottom: 30%;
+        right: 13%;
+        width: 175px;
+    }
+    .char-gravity {
+        top: 9%;
+        right: 4%;
+        width: 230px;
+    }
+}
